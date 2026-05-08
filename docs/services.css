@@ -1,0 +1,129 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: black;
+      color: white;
+      line-height: 1.6;
+    }
+
+    .nav{
+    margin-top: 30px;
+    position: fixed;
+    top: 0;
+    left: 70%;
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.active{
+    color: #fff;
+    padding: 20px;
+    transition: 0.5s ease;
+    margin-left: 50px;
+    position: relative;
+    right: 50px;
+}
+.active:hover{
+    color: #f98502;
+    background-color: white;
+    border-radius: 5px;
+}
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #ccc;
+    }
+
+    .services {
+      padding: 50px 0;
+    }
+
+    .service-box {
+      background-color: #f9860296;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      transition: 0.3s ease;
+    }
+
+    .service-box:hover {
+      transform: translateY(-5px);
+      background-color: #f98602;
+    }
+
+    .service-box h2 {
+      margin-bottom: 15px;
+      color: white;
+    }
+
+    .service-box ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .service-box ul li {
+      margin-bottom: 8px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .cta a {
+      text-decoration: none;
+      background-color: #f98602;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background-color: white;
+      color: black;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .grid {
+        display: flex;
+        gap: 20px;
+      }
+
+      .service-box {
+        flex: 1;
+      }
+    }

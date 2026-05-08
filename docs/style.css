@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+    color: white;
+}
+.nav{
+    margin-top: 30px;
+    position: fixed;
+    top: 0;
+    left: 70%;
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.active{
+    color: #fff;
+    padding: 20px;
+    transition: 0.5s ease;
+    margin-left: 50px;
+    position: relative;
+    right: 50px;
+}
+.active:hover{
+    color: #f98502;
+    background-color: white;
+    border-radius: 5px;
+}
+img{
+    height: 100vh;
+    width: 700px;
+    min-width: 100px;
+}
+.home-content{
+    padding: 30px;
+}
+.home-content1{
+    color: white;
+    background-color: black;
+    box-shadow: 1px 2px 5px 5px #ffffffa8;
+    padding: 120px 120px 120px 120px;
+}
+.home-content-span{
+    color:#f98502;
+    font-size: larger;
+    padding: 3px;
+}
+.hire-btn{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 5px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    border: 1px solid #fff;
+}
+.hire-btn a{
+    color: #f98502;
+}
+.hire-btn:hover{
+    background-color: transparent;
+    border: 1px solid #f98502;
+    color: #f98502;
+}
+.hire-btn a:hover{
+    color: #f98502;
+}
+@media(min-width: 100px){
+    .grid{
+        display: flex;
+        gap: 39px;
+        margin-top: 70px;
+    }
+    .home-content{
+        flex: 1;
+    }
+}
